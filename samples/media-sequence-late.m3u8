@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:10
+#EXTINF:9.0,
+segments/a.ts
+#EXT-X-MEDIA-SEQUENCE:5
+#EXTINF:9.0,
+segments/b.ts

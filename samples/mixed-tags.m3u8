@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-STREAM-INF:BANDWIDTH=1280000
+low/index.m3u8
+#EXTINF:9.0,
+segments/a.ts
