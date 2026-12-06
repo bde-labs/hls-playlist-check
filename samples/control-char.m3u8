@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:10
+#EXTINF:9.0,Intro
+segments/a.ts
+#EXTINF:9.0,
+segments/b.ts
+#EXT-X-ENDLIST

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXTINF:9.0,
+segments/a.ts
+#EXT-X-ENDLIST
